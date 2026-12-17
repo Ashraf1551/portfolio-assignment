@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ali Ashraf | Contact</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="sidebar-profile">
+            <img src="./img/Ali_Ashraf.jpg" alt="Ali Ashraf portrait">
+            <h1>Ali Ashraf</h1>
+            <p>Full-Stack Developer<br>Next.js · TypeScript · Node.js</p>
+        </div>
+
+        <nav>
+            <ul class="sidebar-nav">
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./about.html">About</a></li>
+                <li><a href="./projects.html">Projects</a></li>
+                <li><a href="./contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="social-links">
+                <a href="https://github.com/Ashraf1551" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/ashrafprodev/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://www.aliashrafemon.me" target="_blank" rel="noopener noreferrer">Website</a>
+            </div>
+            <p>&copy; 2026 Ali Ashraf</p>
+        </div>
+    </aside>
+
+    <header class="mobile-header">
+        <a href="./index.html" class="logo"><b>Ashraf</b></a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="mobileNav" aria-expanded="false">☰</button>
+        <nav id="mobileNav">
+            <a href="./index.html">Home</a>
+            <a href="./about.html">About</a>
+            <a href="./projects.html">Projects</a>
+            <a href="./contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <div class="page">
+        <main class="content">
+
+            <section class="hero-panel">
+                <div>
+                    <span class="eyebrow">Contact Me</span>
+                    <h2>Let's build something<br><span>worth shipping.</span></h2>
+                    <p class="lead">Open to project discussions, collaborations, and opportunities in full-stack development.</p>
+                    <p class="bio">Send a message using the form below or reach me directly through email, GitHub, or LinkedIn.</p>
+                </div>
+
+                <div class="hero-card">
+                    <h3>Quick Contact</h3>
+                    <div class="status-item"><span>Email</span><span>mdashrafgmhs@gmail.com</span></div>
+                    <div class="status-item"><span>GitHub</span><span>Ashraf1551</span></div>
+                    <div class="status-item"><span>LinkedIn</span><span>ashrafprodev</span></div>
+                    <div class="status-item"><span>Website</span><span>aliashrafemon.me</span></div>
+                    <div class="status-item"><span>Reply</span><span>Usually by email</span></div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-heading">
+                    <h2>Send a Message</h2>
+                    <p>Fill in the details below and I will get back to you.</p>
+                </div>
+
+                <div class="form-panel">
+                    <article class="panel">
+                        <span class="panel-number">01</span>
+                        <h3>Contact Details</h3>
+                        <div class="detail-list">
+                            <div class="detail-item">
+                                <b>Name</b>
+                                <span>Ali Ashraf</span>
+                            </div>
+                            <div class="detail-item">
+                                <b>Email</b>
+                                <a href="mailto:mdashrafgmhs@gmail.com">mdashrafgmhs@gmail.com</a>
+                            </div>
+                            <div class="detail-item">
+                                <b>Phone / WhatsApp</b>
+                                <a href="tel:+8801521566593">+880 1521-566593</a>
+                            </div>
+                            <div class="detail-item">
+                                <b>GitHub</b>
+                                <a href="https://github.com/Ashraf1551" target="_blank" rel="noopener noreferrer">github.com/Ashraf1551</a>
+                            </div>
+                            <div class="detail-item">
+                                <b>LinkedIn</b>
+                                <a href="https://www.linkedin.com/in/ashrafprodev/" target="_blank" rel="noopener noreferrer">linkedin.com/in/ashrafprodev</a>
+                            </div>
+                            <div class="detail-item">
+                                <b>Website</b>
+                                <a href="https://www.aliashrafemon.me" target="_blank" rel="noopener noreferrer">aliashrafemon.me</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="panel">
+                        <span class="panel-number">02</span>
+                        <h3>Message Form</h3>
+
+                        <form id="contactForm" novalidate>
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name">
+                            <span class="error" id="nameError"></span>
+
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email address">
+                            <span class="error" id="emailError"></span>
+
+                            <label for="subject">Select Topic *</label>
+                            <select id="subject" name="subject">
+                                <option value="">Choose a subject</option>
+                                <option value="Project Discussion">Project Discussion</option>
+                                <option value="Collaboration">Collaboration</option>
+                                <option value="General Inquiry">General Inquiry</option>
+                            </select>
+                            <span class="error" id="subjectError"></span>
+
+                            <label>Preferred Reply Method:</label>
+                            <div class="inline">
+                                <label><input type="radio" name="replyMethod" value="Email" checked> Email</label>
+                                <label><input type="radio" name="replyMethod" value="Phone"> Phone</label>
+                                <label><input type="radio" name="replyMethod" value="WhatsApp"> WhatsApp</label>
+                            </div>
+
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Write your message here..."></textarea>
+                            <span class="error" id="messageError"></span>
+
+                            <div class="inline">
+                                <label><input type="checkbox" id="agreeCheck"> I confirm that the information above is accurate.</label>
+                            </div>
+                            <span class="error" id="checkError"></span>
+
+                            <button type="submit" class="btn">Send Message</button>
+                            <p id="successMsg"></p>
+                        </form>
+                    </article>
+                </div>
+            </section>
+
+            <footer class="page-footer">
+                <span>&copy; 2026 Ali Ashraf. All Rights Reserved.</span>
+                <a href="mailto:mdashrafgmhs@gmail.com">mdashrafgmhs@gmail.com</a>
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
